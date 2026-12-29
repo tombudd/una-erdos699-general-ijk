@@ -1,0 +1,8 @@
+name = "una_amdr001_erdos699_deep_general_ijk"
+defaultTargets = ["Solution"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

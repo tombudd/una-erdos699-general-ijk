@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "declarations": [
+    "UNAAMDR001Erdos699Deep.binom_one_right",
+    "UNAAMDR001Erdos699Deep.binom_absorption",
+    "UNAAMDR001Erdos699Deep.prime_not_dvd_of_pos_lt",
+    "UNAAMDR001Erdos699Deep.prime_dvd_binom_of_shifted_dvd",
+    "UNAAMDR001Erdos699Deep.erdos699_general_shifted_residue_family",
+    "UNAAMDR001Erdos699Deep.erdos699_general_prime_power_shifted_family"
+  ],
+  "llm_invoked": false,
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "qwen_used": false,
+  "solution_module": "Solution"
+}

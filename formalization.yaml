@@ -1,0 +1,104 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "Erdős Problem #699 — General-(i, j, p, k, r) Shifted-Residue & Prime-Power Family (Mathlib-Free Lean 4)"
+  description: "Self-contained, Mathlib-free Lean 4.32.2 proof of Erdős Problem #699 (and the Erdős–Szekeres strengthening p > i) for all 1 <= i < j <= n / 2, all primes p > j, all exponents k >= 1, and all shifts 0 <= r < i with p^k | (n - r), proved from first principles via binomial absorption and Euclid's lemma."
+  authors:
+    - name: "Tom Budd"
+      role: "UNA Founder & Verification Steward"
+  license: "Apache-2.0"
+
+sources:
+  - id: "ErSz78"
+    title: "Some number theoretic problems on binomial coefficients"
+    url: "https://www.erdosproblems.com/699"
+    relationship: "adapts"
+  - id: "Le26"
+    title: "Erdős Problem 699 in Lean: every counterexample has n <= j^2"
+    url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-27-000020&version=1"
+    relationship: "adapts"
+  - id: "Sh26"
+    title: "Erdős Problem #699, index 3: no counterexample up to 10^24 (with a Lean 4 proof of the reduction)"
+    url: "https://doi.org/10.5281/zenodo.25439464"
+    relationship: "adapts"
+  - id: "Du26"
+    title: "erdos-699-pow2-lean (commit 1515bae)"
+    url: "https://github.com/staccDOTsol/erdos-699-pow2-lean"
+    relationship: "adapts"
+
+classification:
+  arxiv:
+    - "math.NT"
+    - "math.CO"
+  msc2020:
+    - "11B65"
+    - "11A05"
+
+status:
+  scope: "Proves Erdős #699 and the strict Erdős–Szekeres strengthening (p > i) for all shifted-residue prime-power families p^k | (n - r) with 0 <= r < i < j < p; does not settle full Erdős #699."
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+main_results:
+  - description: "Verified Lean 4 theorem UNAAMDR001Erdos699Deep.binom_one_right"
+    declaration: "UNAAMDR001Erdos699Deep.binom_one_right"
+    file: "Solution.lean"
+    sorry_count: 0
+    axioms:
+      - "propext"
+      - "Quot.sound"
+    comparator_config: "comparator.json"
+  - description: "Verified Lean 4 theorem UNAAMDR001Erdos699Deep.binom_absorption"
+    declaration: "UNAAMDR001Erdos699Deep.binom_absorption"
+    file: "Solution.lean"
+    sorry_count: 0
+    axioms:
+      - "propext"
+      - "Quot.sound"
+    comparator_config: "comparator.json"
+  - description: "Verified Lean 4 theorem UNAAMDR001Erdos699Deep.prime_not_dvd_of_pos_lt"
+    declaration: "UNAAMDR001Erdos699Deep.prime_not_dvd_of_pos_lt"
+    file: "Solution.lean"
+    sorry_count: 0
+    axioms:
+      - "propext"
+      - "Quot.sound"
+    comparator_config: "comparator.json"
+  - description: "Verified Lean 4 theorem UNAAMDR001Erdos699Deep.prime_dvd_binom_of_shifted_dvd"
+    declaration: "UNAAMDR001Erdos699Deep.prime_dvd_binom_of_shifted_dvd"
+    file: "Solution.lean"
+    sorry_count: 0
+    axioms:
+      - "propext"
+      - "Quot.sound"
+    comparator_config: "comparator.json"
+  - description: "Verified Lean 4 theorem UNAAMDR001Erdos699Deep.erdos699_general_shifted_residue_family"
+    declaration: "UNAAMDR001Erdos699Deep.erdos699_general_shifted_residue_family"
+    file: "Solution.lean"
+    sorry_count: 0
+    axioms:
+      - "propext"
+      - "Quot.sound"
+    comparator_config: "comparator.json"
+  - description: "Verified Lean 4 theorem UNAAMDR001Erdos699Deep.erdos699_general_prime_power_shifted_family"
+    declaration: "UNAAMDR001Erdos699Deep.erdos699_general_prime_power_shifted_family"
+    file: "Solution.lean"
+    sorry_count: 0
+    axioms:
+      - "propext"
+      - "Quot.sound"
+    comparator_config: "comparator.json"
+
+automation:
+  methods:
+    - method: "agent"
+      framework: "Antigravity external advisory proof drafting (Founder-reviewed)"
+      models: ["gemini"]
+    - method: "autonomous"
+      framework: "UNA-1 / Apollo deterministic zero-LLM verification & packaging (CANON-BRAIN-56)"
+      models: []
+
+review:
+  status: "self-assessed"

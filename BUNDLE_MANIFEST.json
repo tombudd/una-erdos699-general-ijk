@@ -1,0 +1,27 @@
+{
+  "challenge_bytes": 1345,
+  "challenge_lines": 41,
+  "declarations": [
+    "UNAAMDR001Erdos699Deep.binom_one_right",
+    "UNAAMDR001Erdos699Deep.binom_absorption",
+    "UNAAMDR001Erdos699Deep.prime_not_dvd_of_pos_lt",
+    "UNAAMDR001Erdos699Deep.prime_dvd_binom_of_shifted_dvd",
+    "UNAAMDR001Erdos699Deep.erdos699_general_shifted_residue_family",
+    "UNAAMDR001Erdos699Deep.erdos699_general_prime_power_shifted_family"
+  ],
+  "files_sha256": {
+    "Challenge.lean": "1f501fd3c00612182d08900dcc4f8e817168e74ab2f8302c5dd010c48b6bcc0d",
+    "LICENSE": "4f8e1959a340f51df0edca3ff0859fe3f7dab58ebf884454123a02311b6fcb6f",
+    "Solution.lean": "ffc90d62d3b02e3b15a9f8831f34110a2c42c5f0f4717ae70febfba90bfd5137",
+    "comparator.json": "e946649e34d0cf3f8e81ab0cdc7e3fa8255bf72ae6777377e69c63352b755402",
+    "formalization.yaml": "1bc47c6b6c37a08221aca4c219ad78e7ab0f89145308719efe34d4b3803e9e62",
+    "lakefile.toml": "a5b54e0e9fe6de4e73451a75a4cb44e98339d0f50c20bb4a2985206ac2769c2a",
+    "lean-toolchain": "2bdc48adfa58d0017e538a0ad117c5d73d35deec879978f909406a80c8037273"
+  },
+  "formalization_yaml_version": "v0.4",
+  "llm_invoked": false,
+  "network_attempted": false,
+  "qwen_used": false,
+  "recorded_utc": "2026-12-29T18:20:18.755906+00:00",
+  "schema": "UNA_PALOMAR_BUNDLE_MANIFEST_V1"
+}
