@@ -4,7 +4,10 @@ version: "v0.4"
 
 project:
   name: "Erdős Problem #699 — General-(i, j, p, k, r) Shifted-Residue & Prime-Power Family (Mathlib-Free Lean 4)"
-  description: "Self-contained, Mathlib-free Lean 4.32.2 proof of Erdős Problem #699 (and the Erdős–Szekeres strengthening p > i) for all 1 <= i < j <= n / 2, all primes p > j, all exponents k >= 1, and all shifts 0 <= r < i with p^k | (n - r), proved from first principles via binomial absorption and Euclid's lemma."
+  description: "Self-contained, Mathlib-free Lean 4 proof of Erdős Problem #699 (and the Erdős–Szekeres strengthening p > i) for all 1 <= i < j <= n / 2, all primes p > j, all exponents k >= 1, and all shifts 0 <= r < i with p^k | (n - r), proved from first principles via binomial absorption and Euclid's lemma."
+  responsible_maintainers:
+    - name: "Tom Budd"
+      github: "tombudd"
   authors:
     - name: "Tom Budd"
       role: "UNA Founder & Verification Steward"
