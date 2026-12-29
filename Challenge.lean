@@ -1,4 +1,8 @@
+module
+
 /-! Auto-generated Palomar Challenge module (statement-only, zero LLM). -/
+
+@[expose] public section
 
 namespace UNAAMDR001Erdos699Deep
 

@@ -1,3 +1,5 @@
+module
+
 /-!
 # AMDR-001 Deep Clean-Room General-(i, j, p, k, r) Theorem for Erdos Problem #699
 
@@ -8,6 +10,8 @@ Prior-art attribution (mandatory):
   - [Sh26] A. Shaik (2026), arshad3e/erdos-699-index-3 (commit 4aeea26a).
   - [Du26] J. Dunn / staccDOTsol (2026), erdos-699-pow2-lean (commit 1515bae).
 -/
+
+@[expose] public section
 
 namespace UNAAMDR001Erdos699Deep
 
@@ -151,10 +155,5 @@ theorem erdos699_general_prime_power_shifted_family
       exact Nat.dvd_mul_left p (p ^ m)
   exact erdos699_general_shifted_residue_family n i j p r hi hij hjn hp hjp hri
     (Nat.dvd_trans hp_dvd_pk hdvd)
-
-#print axioms binom_absorption
-#print axioms prime_dvd_binom_of_shifted_dvd
-#print axioms erdos699_general_shifted_residue_family
-#print axioms erdos699_general_prime_power_shifted_family
 
 end UNAAMDR001Erdos699Deep
