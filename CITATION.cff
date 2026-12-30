@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this Lean 4 formalization, please cite it using these metadata."
 type: software
 title: "Erdős Problem #699: Shifted-Residue General-(i, j, p, k, r) Mathlib-Free Lean 4 Formalization"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-30"
 license: "Apache-2.0"
 repository-code: "https://github.com/tombudd/una-erdos699-general-ijk"
