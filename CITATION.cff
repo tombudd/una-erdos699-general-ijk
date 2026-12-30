@@ -6,6 +6,7 @@ version: "1.1.0"
 date-released: "2026-12-30"
 license: "Apache-2.0"
 repository-code: "https://github.com/tombudd/una-erdos699-general-ijk"
+doi: "10.5281/zenodo.25814258"
 authors:
   - family-names: "Budd"
     given-names: "Tom"
