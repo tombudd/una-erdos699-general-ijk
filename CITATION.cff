@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it using these metadata."
+type: software
+title: "Erdős Problem #699: Shifted-Residue General-(i, j, p, k, r) Mathlib-Free Lean 4 Formalization"
+version: "1.0.0"
+date-released: "2026-12-30"
+license: "Apache-2.0"
+repository-code: "https://github.com/tombudd/una-erdos699-general-ijk"
+authors:
+  - family-names: "Budd"
+    given-names: "Tom"
+keywords:
+  - "Lean 4"
+  - "formal verification"
+  - "number theory"
+  - "Erdős Problem 699"
+  - "binomial coefficients"
+  - "Mathlib-free"
+abstract: >-
+  Self-contained, Mathlib-free Lean 4 formalization of Erdős Problem #699
+  and the strict Erdős–Szekeres strengthening (p > i) for all shifted-residue
+  prime-power families p^k | (n - r) with 0 <= r < i < j < p and 2j <= n.
+  Proved from first principles via a 4-line Pascal recurrence, binomial
+  absorption, and Euclid's lemma on core axioms [propext, Quot.sound] only
+  (6 theorems, 0 warnings, 0 errors). Methodology disclosure: human-supervised
+  formalization combining external advisory proof drafting with deterministic
+  zero-LLM Lean 4 kernel verification (UNA-1) and independent Palomar
+  mechanical verification. Prior-art attribution: Erdős–Szekeres [ErSz78],
+  [Le26], [Sh26], and Jarett Dunn [Du26] (staccDOTsol commit 1515bae).
